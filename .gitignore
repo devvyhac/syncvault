@@ -1,0 +1,26 @@
+### Visual Studio / .NET ###
+bin/
+obj/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userosscache
+*.vs
+.vscode/
+.DS_Store
+
+# SQLite DB files
+*.db
+
+# Rider
+.idea/
+
+# NuGet
+packages/
+*.nupkg
+
+# Build outputs
+*.dll
+*.exe
+*.pdb

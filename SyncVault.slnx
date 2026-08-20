@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Client/" />
+  <Folder Name="/src/Client/App/">
+    <Project Path="src/Client/App/SyncVault.Client.csproj" />
+  </Folder>
+  <Folder Name="/src/Client/Core/">
+    <Project Path="src/Client/Core/SyncVault.Client.Core.csproj" />
+  </Folder>
+  <Folder Name="/src/Server/" />
+  <Folder Name="/src/Server/Api/">
+    <Project Path="src/Server/Api/SyncVault.Server.csproj" />
+  </Folder>
+  <Folder Name="/src/Server/Application/">
+    <Project Path="src/Server/Application/SyncVault.Application.csproj" />
+  </Folder>
+  <Folder Name="/src/Server/Domain/">
+    <Project Path="src/Server/Domain/SyncVault.Domain.csproj" />
+  </Folder>
+</Solution>

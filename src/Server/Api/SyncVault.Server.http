@@ -1,0 +1,6 @@
+@SyncVault.Server_HostAddress = http://localhost:5186
+
+GET {{SyncVault.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
